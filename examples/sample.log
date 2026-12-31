@@ -1,0 +1,5 @@
+2026-02-12T10:15:01Z INFO service=checkout request accepted id=8f912abd
+2026-02-12T10:15:03Z WARN service=checkout upstream latency above threshold 1200ms
+2026-02-12T10:15:05Z ERROR service=checkout payment-api request timed out after 3000ms
+2026-02-12T10:15:08Z ERROR service=checkout payment-api request timed out after 3000ms
+2026-02-12T10:15:12Z INFO service=checkout retry queued
